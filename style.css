@@ -1,8 +1,8 @@
 /* Warna Dasar Netral */
 :root {
     --color-primary: #2c3e50; /* Navy Blue - Untuk Header/Footer */
-    --color-secondary: #f4f4f4; /* Off-White - Untuk Latar Belakang Body */
-    --color-accent: #f39c12; /* Mustard/Gold - Aksen */
+    --color-secondary: #f8f9fa; /* Lightest Gray - Latar Belakang Body (Lebih terang) */
+    --color-accent: #1abc9c; /* Teal/Turquoise - Aksen Baru (Kebalikan dari Orange) */
     --color-sidebar-bg: #ffffff; /* Putih Bersih untuk Sidebar */
     --color-text: #333;
     --color-soft-border: #e0e0e0;
@@ -67,6 +67,7 @@ body {
     color: var(--color-primary);
     font-size: 1.8em;
     margin-bottom: 15px;
+    /* Menggunakan aksen baru */
     border-bottom: 3px solid var(--color-accent);
     padding-bottom: 10px;
 }
@@ -78,6 +79,7 @@ body {
 
 .btn-selengkapnya {
     display: inline-block;
+    /* Menggunakan aksen baru */
     background-color: var(--color-accent);
     color: white;
     padding: 10px 20px;
@@ -88,7 +90,8 @@ body {
 }
 
 .btn-selengkapnya:hover {
-    background-color: #e67e22; 
+    /* Hover aksen baru (Teal yang lebih gelap) */
+    background-color: #16a085; 
 }
 
 /* Gaya Profil */
@@ -105,6 +108,7 @@ body {
     height: 80px;
     border-radius: 50%;
     margin-right: 20px;
+    /* Menggunakan aksen baru */
     border: 3px solid var(--color-accent);
     object-fit: cover;
 }
@@ -136,6 +140,7 @@ body {
 }
 
 .sidebar-box h4 {
+    /* Menggunakan aksen baru */
     border-bottom: 2px solid var(--color-accent);
     padding-bottom: 8px;
     margin-bottom: 15px;
@@ -144,6 +149,7 @@ body {
 }
 
 .sidebar-box h4 i {
+    /* Menggunakan aksen baru */
     margin-right: 8px;
     color: var(--color-accent);
 }
@@ -166,6 +172,7 @@ body {
 }
 
 .sidebar-box ul li a:hover, .sidebar-box ul li:hover {
+    /* Menggunakan aksen baru */
     color: var(--color-accent);
 }
 
@@ -176,6 +183,7 @@ body {
 /* --- Form Styling (Baru) --- */
 #kontak-form-area {
     width: 100%; /* Agar mengisi lebar penuh */
+    /* Menggunakan latar belakang baru */
     background-color: var(--color-secondary);
     padding: 40px 0;
 }
@@ -194,12 +202,13 @@ body {
     text-align: center;
     color: var(--color-primary);
     margin-bottom: 25px;
+    /* Menggunakan aksen baru */
     border-bottom: 3px solid var(--color-accent);
     padding-bottom: 10px;
 }
 
 label {
-    display: block; /* Label harus block agar input di bawahnya */
+    display: block; 
     margin-bottom: 5px;
     font-weight: bold;
     color: #333;
@@ -225,12 +234,14 @@ input[type="tel"]:focus,
 select:focus,
 textarea:focus {
     outline: none;
-    border-color: var(--color-accent); /* Aksen emas saat fokus */
-    box-shadow: 0 0 5px rgba(243, 156, 18, 0.5);
+    /* Menggunakan aksen baru saat fokus */
+    border-color: var(--color-accent); 
+    box-shadow: 0 0 5px rgba(26, 188, 156, 0.5); /* RGB dari #1abc9c */
 }
 
 .form-container button {
     width: 100%;
+    /* Menggunakan aksen baru */
     background-color: var(--color-accent);
     color: white;
     padding: 15px;
@@ -241,7 +252,8 @@ textarea:focus {
 }
 
 .form-container button:hover {
-    background-color: #e67e22;
+    /* Hover aksen baru */
+    background-color: #16a085;
 }
 
 .required {
